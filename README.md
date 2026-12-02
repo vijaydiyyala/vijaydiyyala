@@ -1,6 +1,6 @@
 # Hi, I'm Vijay 👋
 
-📱 Mobile Software Engineer with 2.5 years of experience building 
+📱 Mobile Software Engineer around 3 years of experience building 
 cross-platform and native apps for iOS & Android.
 
 ## 🚀 What I Do
